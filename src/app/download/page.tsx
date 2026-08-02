@@ -71,18 +71,24 @@ text-gray-600
               Available on Google Play
             </p>
 
-            <button
+            <a
+              href="https://play.google.com/store/apps/details?id=com.globalorigin.livinamerica&pcampaignid=web_share"
+              target="_blank"
+              rel="noopener noreferrer"
               className="
-mt-6
-bg-[#1234E3]
-text-white
-px-8
-py-4
-rounded-full
-"
+    inline-block
+    mt-6
+    bg-[#1234E3]
+    text-white
+    px-8
+    py-4
+    rounded-full
+    hover:bg-blue-700
+    transition
+  "
             >
               Google Play
-            </button>
+            </a>
           </div>
 
           <div
@@ -111,18 +117,24 @@ text-gray-600
               Available on the App Store
             </p>
 
-            <button
+            <a
+              href="https://apps.apple.com/us/app/livin-america/id6753684904"
+              target="_blank"
+              rel="noopener noreferrer"
               className="
-mt-6
-bg-[#1234E3]
-text-white
-px-8
-py-4
-rounded-full
-"
+    inline-block
+    mt-6
+    bg-[#1234E3]
+    text-white
+    px-8
+    py-4
+    rounded-full
+    hover:bg-blue-700
+    transition
+  "
             >
               App Store
-            </button>
+            </a>
           </div>
         </div>
 
